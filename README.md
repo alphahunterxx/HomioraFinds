@@ -1,2 +1,3 @@
 # HomioraFinds
-I promote and recommend useful Home &amp; Kitchen products through Amazon Affiliate links. Explore quality kitchen tools, home essentials, and practical items that can help improve your daily life.
+As an Amazon Associate, I may earn a commission from qualifying purchases made through affiliate links at no additional cost to you.
+Thank you for visiting and supporting my work!
